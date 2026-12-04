@@ -7,6 +7,8 @@ and this project adheres to [Explicit Versioning](https://github.com/exadra37-ve
 
 ## [Unreleased]
 ### Added
+- `wt.calib` package: smoothed surfaces for the gust vane calibration (`vane1MC`, `vaneTurbulence`), the fitting function
+  `fitGustVaneModels` and the Cobra probe measurement data they are fitted to (September 2026, 15 to 40 m/s).
 ### Changed
 ### Deprecated
 ### Removed
